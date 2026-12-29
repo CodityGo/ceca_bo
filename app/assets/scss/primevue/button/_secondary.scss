@@ -1,0 +1,5 @@
+@use '@/assets/scss/abstracts/variables' as *;
+
+.app-button.secondary {
+  @apply bg-white text-brand-ink border-brand-haze hover:border-brand hover:text-brand;
+}

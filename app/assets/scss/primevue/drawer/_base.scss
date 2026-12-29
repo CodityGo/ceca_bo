@@ -1,0 +1,9 @@
+@use '@/assets/scss/abstracts/variables' as *;
+
+.general-drawer.p-drawer {
+  @apply bg-brand-deep text-white border-none;
+
+  .p-drawer-header {
+    @apply px-5 py-4;
+  }
+}

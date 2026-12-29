@@ -1,0 +1,22 @@
+@use '@/assets/scss/abstracts/variables' as *;
+
+.general-select.general-form {
+  @apply flex flex-col gap-1.5;
+
+  label {
+    @apply text-sm font-bold text-brand-ink;
+  }
+
+  .p-select {
+    @apply w-full bg-white rounded-xl border border-solid border-brand-haze;
+
+    &.p-focus {
+      @apply border-brand;
+    }
+  }
+}
+
+// El selector chico de los filtros de una lista.
+.general-select.solo-filter .p-select {
+  @apply min-w-44 bg-white rounded-xl border border-solid border-brand-haze;
+}

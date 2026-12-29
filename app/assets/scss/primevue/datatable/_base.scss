@@ -1,0 +1,25 @@
+@use '@/assets/scss/abstracts/variables' as *;
+
+.app-table.p-datatable {
+  @apply rounded-card overflow-hidden border border-solid border-brand-mist bg-white;
+
+  .p-datatable-thead > tr > th {
+    @apply bg-brand-snow text-brand-ink text-xs font-bold uppercase tracking-wider py-3;
+  }
+
+  .p-datatable-tbody > tr {
+    @apply text-sm text-text;
+
+    &:hover {
+      @apply bg-brand-snow;
+    }
+  }
+
+  .p-datatable-tbody > tr > td {
+    @apply py-3;
+  }
+
+  .p-paginator {
+    @apply border-t border-solid border-brand-mist;
+  }
+}

@@ -1,0 +1,91 @@
+@use '@/assets/scss/abstracts/variables' as *;
+
+// Panel con menú lateral fijo a la izquierda; en pantallas angostas el menú
+// pasa a un cajón y aparece una barra superior.
+.panel-layout {
+  @apply min-h-screen flex;
+}
+
+.panel-sidebar {
+  @apply bg-brand-night hidden lg:flex flex-col w-sidebar shrink-0 h-screen sticky top-0 text-white overflow-y-auto;
+
+  .sidebar-brand {
+    @apply flex items-center gap-3 px-5 py-5;
+
+    img {
+      @apply h-12 w-auto;
+    }
+
+    span {
+      @apply font-display text-xl font-extrabold leading-none;
+    }
+
+    small {
+      @apply block text-xs font-semibold text-brand-haze tracking-widest uppercase;
+    }
+  }
+}
+
+.sidebar-nav {
+  @apply flex flex-col gap-4 px-3 pb-6;
+
+  .nav-group-title {
+    @apply px-3 pb-1 text-xs font-bold uppercase tracking-widest text-white/50;
+  }
+
+  a {
+    @apply flex items-center gap-3 px-3 py-2.5 rounded-xl text-white/80 font-semibold text-sm no-underline transition-colors;
+
+    .material-symbols-rounded {
+      @apply text-xl w-6 text-center;
+    }
+
+    &:hover {
+      @apply bg-white/10 text-white;
+    }
+
+    &.is-active {
+      @apply bg-brand text-white;
+    }
+  }
+
+  .nav-badge {
+    @apply ml-auto min-w-6 px-1.5 py-0.5 rounded-full bg-gold text-white text-xs font-bold text-center;
+  }
+
+  a.is-active .nav-badge {
+    @apply bg-white text-brand;
+  }
+}
+
+.panel-main {
+  @apply flex-1 min-w-0 flex flex-col;
+}
+
+.panel-topbar {
+  @apply sticky top-0 z-30 flex items-center justify-between gap-3 px-5 py-3 bg-white/90 backdrop-blur border-b border-solid border-brand-mist;
+
+  .topbar-menu {
+    @apply lg:hidden w-10 h-10 rounded-xl border-none bg-brand-mist text-brand-ink cursor-pointer text-lg;
+  }
+
+  .topbar-user {
+    @apply ml-auto flex items-center gap-3 text-sm;
+
+    strong {
+      @apply block text-brand-ink;
+    }
+
+    small {
+      @apply block text-text-body;
+    }
+  }
+}
+
+.panel-content {
+  @apply flex-1 w-full max-w-panel mx-auto px-4 md:px-8 py-6 md:py-8;
+}
+
+.general-drawer.panel-menu {
+  @apply bg-brand-night text-white;
+}

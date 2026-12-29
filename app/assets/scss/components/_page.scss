@@ -1,0 +1,159 @@
+@use '@/assets/scss/abstracts/variables' as *;
+
+.page-header {
+  @apply flex flex-wrap items-end justify-between gap-4 mb-6;
+
+  h1 {
+    @apply text-3xl md:text-4xl font-extrabold text-brand-ink leading-tight;
+  }
+
+  p {
+    @apply m-0 mt-1 text-text-body;
+  }
+
+  .page-actions {
+    @apply flex flex-wrap items-center gap-2;
+  }
+}
+
+.panel-card {
+  @apply bg-white rounded-card border border-solid border-brand-mist p-5 md:p-6;
+
+  > header {
+    @apply flex flex-wrap items-center justify-between gap-3 mb-4;
+
+    h2 {
+      @apply text-xl font-extrabold text-brand-ink;
+    }
+
+    p {
+      @apply m-0 text-sm text-text-body;
+    }
+  }
+}
+
+.stat-card {
+  @apply bg-white rounded-card border border-solid border-brand-mist p-5 min-h-stat flex flex-col justify-between gap-2;
+
+  .stat-label {
+    @apply text-sm font-semibold text-text-body;
+  }
+
+  .stat-value {
+    @apply font-display text-3xl font-extrabold text-brand-ink leading-none;
+  }
+
+  .stat-hint {
+    @apply text-xs text-text-body;
+  }
+
+  &.is-accent {
+    @apply bg-brand text-white border-brand;
+
+    .stat-label,
+    .stat-hint {
+      @apply text-white/80;
+    }
+
+    .stat-value {
+      @apply text-white;
+    }
+  }
+
+  &.is-gold {
+    @apply bg-gold border-gold;
+  }
+}
+
+.filters-bar {
+  @apply flex flex-wrap items-center gap-3 mb-4;
+}
+
+.status-tag {
+  @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold whitespace-nowrap;
+
+  &.is-success {
+    @apply bg-mint/25 text-emerald-800;
+  }
+  &.is-warning {
+    @apply bg-gold/30 text-amber-900;
+  }
+  &.is-danger {
+    @apply bg-red-100 text-red-700;
+  }
+  &.is-neutral {
+    @apply bg-brand-mist text-brand-ink;
+  }
+  &.is-info {
+    @apply bg-electric/10 text-electric;
+  }
+}
+
+.amount {
+  @apply whitespace-nowrap;
+  font-variant-numeric: tabular-nums;
+
+  &.is-positive {
+    @apply text-emerald-700 font-bold;
+  }
+  &.is-negative {
+    @apply text-red-600 font-bold;
+  }
+}
+
+.detail-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3;
+
+  dt {
+    @apply text-xs font-bold uppercase tracking-wider text-text-body;
+  }
+
+  dd {
+    @apply m-0 text-base text-text break-words;
+  }
+}
+
+.image-thumb {
+  @apply w-14 h-14 rounded-xl object-cover bg-brand-mist;
+}
+
+.chart-box {
+  @apply relative h-chart;
+}
+
+.page-loader {
+  @apply flex items-center justify-center py-16 text-brand;
+}
+
+// Una barra de magnitud dentro de una tabla: un solo tono, desde la misma base.
+.magnitude {
+  @apply h-2 rounded-r bg-brand;
+}
+
+.legend-dot {
+  @apply inline-block w-2.5 h-2.5 rounded-full mr-2;
+}
+
+.catalog-row {
+  @apply bg-white rounded-card border border-solid border-brand-mist p-3 md:p-4 flex flex-wrap items-center gap-3;
+
+  &.is-hidden {
+    @apply opacity-60;
+  }
+
+  .catalog-icon {
+    @apply w-11 h-11 rounded-xl flex items-center justify-center text-2xl shrink-0 bg-brand-mist text-brand;
+  }
+
+  strong {
+    @apply block text-brand-ink;
+  }
+
+  small {
+    @apply block text-text-body;
+  }
+}
+
+.repeat-row {
+  @apply flex flex-wrap items-center gap-2 p-3 rounded-xl bg-brand-snow;
+}

@@ -1,0 +1,9 @@
+@use '@/assets/scss/abstracts/variables' as *;
+
+.general-input.general-form .p-textarea {
+  @apply w-full min-h-24 bg-white text-text text-base rounded-xl border border-solid border-brand-haze px-3.5 py-2.5 resize-y;
+
+  &:enabled:focus {
+    @apply border-brand;
+  }
+}

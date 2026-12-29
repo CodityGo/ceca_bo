@@ -1,0 +1,32 @@
+@use '@/assets/scss/abstracts/variables' as *;
+
+// Un campo con su etiqueta y su error, para todos los formularios del panel.
+.general-input.general-form {
+  @apply flex flex-col gap-1.5;
+
+  label {
+    @apply text-sm font-bold text-brand-ink;
+  }
+
+  .field-hint {
+    @apply text-xs text-text-body;
+  }
+
+  .field-error {
+    @apply text-sm font-semibold text-red-600;
+  }
+
+  .p-inputtext,
+  .p-inputnumber-input,
+  .p-password-input {
+    @apply w-full bg-white text-text text-base rounded-xl border border-solid border-brand-haze px-3.5 py-2.5;
+
+    &:enabled:focus {
+      @apply border-brand;
+    }
+
+    &.p-invalid {
+      @apply border-red-500;
+    }
+  }
+}

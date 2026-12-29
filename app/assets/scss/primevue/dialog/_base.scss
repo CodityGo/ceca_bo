@@ -1,0 +1,17 @@
+@use '@/assets/scss/abstracts/variables' as *;
+
+.app-dialog.p-dialog {
+  @apply w-full max-w-dialog rounded-card;
+
+  &.is-wide {
+    @apply max-w-dialog-wide;
+  }
+
+  .p-dialog-title {
+    @apply font-display text-2xl font-extrabold text-brand-ink;
+  }
+
+  .dialog-actions {
+    @apply flex justify-end gap-3 pt-2;
+  }
+}

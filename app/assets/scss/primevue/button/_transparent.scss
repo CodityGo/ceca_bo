@@ -1,0 +1,5 @@
+@use '@/assets/scss/abstracts/variables' as *;
+
+.app-button.transparent {
+  @apply bg-transparent text-brand border-transparent px-2 hover:text-brand-strong;
+}
